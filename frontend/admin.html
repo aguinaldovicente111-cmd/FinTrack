@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - FinTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+    <!-- HEADER (igual ao dashboard, com Admin ativo) -->
+    <header class="main-header">
+        <div class="brand">
+            <div class="brand-dot"></div>
+            <div>
+                <div class="brand-title">FinTrack</div>
+                <div class="brand-subtitle" data-i18n="dash.brandSubtitle">Painel Financeiro Pessoal</div>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <nav class="header-nav">
+                <a href="index.html" class="header-link">Dashboard</a>
+                <a href="admin.html" class="header-link active" data-i18n="nav.admin">Admin</a>
+            </nav>
+
+            <div class="header-controls">
+                <button id="btn-toggle-theme" class="btn-theme">🌙</button>
+                <select id="lang-select" class="lang-select">
+                    <option value="pt">PT</option>
+                    <option value="en">EN</option>
+                </select>
+            </div>
+
+            <div class="user-pill">
+                <div class="user-avatar">A</div>
+                <div class="user-name">
+                    <span id="nome-utilizador">Admin</span>
+                </div>
+            </div>
+
+            <button id="btn-logout" class="btn-logout">Sair</button>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <a href="index.html" class="btn-back">
+            &larr; Voltar ao Dashboard
+        </a>
+
+        <section class="section">
+            <div class="section-header">
+                <h2 data-i18n="admin.title">Área de Administração</h2>
+            </div>
+
+            <div class="section-card">
+                <p data-i18n="admin.subtitle">Gerir os utilizadores do sistema.</p>
+
+                <div id="mensagem-admin" class="mensagem" style="display:none;"></div>
+
+                <div style="margin-top:1rem; overflow-x:auto;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th data-i18n="admin.table.id">ID</th>
+                                <th data-i18n="admin.table.name">Nome</th>
+                                <th data-i18n="admin.table.email">Email</th>
+                                <th data-i18n="admin.table.type">Tipo</th>
+                                <th data-i18n="admin.table.actions">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-utilizadores">
+                            <tr><td colspan="5" style="padding:0.75rem;">A carregar utilizadores...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        © 2026 FinTrack – Sistema de Gestão Financeira Pessoal
+    </footer>
+
+    <script src="js/lang.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

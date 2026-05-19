@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha - FinTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth">
+    <header class="auth-header">
+        <div class="brand">
+            <div class="brand-dot"></div>
+            <div>
+                <div class="brand-title">FinTrack</div>
+                <div class="brand-subtitle" data-i18n="brand.subtitle">Gestão Financeira Pessoal</div>
+            </div>
+        </div>
+
+        <div class="header-controls">
+            <button id="btn-toggle-theme" class="btn-theme">🌙</button>
+            <select id="lang-select" class="lang-select">
+                <option value="pt">PT</option>
+                <option value="en">EN</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="auth-main">
+        <div class="auth-card">
+            <h1 data-i18n="forgot.title">Recuperar senha</h1>
+            <p class="auth-subtitle" data-i18n="forgot.subtitle">
+                Introduza o seu email para receber um link de redefinição de senha.
+            </p>
+
+            <form id="form-esqueci">
+                <div class="form-group">
+                    <label for="email" data-i18n="forgot.emailLabel">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="o.seu@email.com">
+                </div>
+
+                <button type="submit" class="button-primary" data-i18n="forgot.button">
+                    Enviar link de recuperação
+                </button>
+            </form>
+
+            <div id="mensagem" class="mensagem"></div>
+
+            <div id="area-link-reset" style="margin-top:1rem; text-align:center; font-size:0.8rem;"></div>
+
+            <p class="auth-footer-text">
+                <a href="login.html" data-i18n="register.loginLink">Entrar</a>
+            </p>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        © 2026 FinTrack – Sistema de Gestão Financeira Pessoal
+    </footer>
+
+    <script src="js/lang.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/esqueci_senha.js"></script>
+</body>
+</html>

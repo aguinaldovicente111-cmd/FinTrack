@@ -1,0 +1,15 @@
+# Sistema de ficheiros / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependências típicas (se algum dia usar npm/composer)
+node_modules/
+vendor/
+
+# Ficheiros de ambiente/segredo
+backend/config/config.php
+
+# Ficheiros temporários
+*.log
